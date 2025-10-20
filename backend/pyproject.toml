@@ -1,0 +1,21 @@
+[project]
+name = "budget-explorer-backend"
+version = "0.1.0"
+description = "AI-powered civic budget analysis backend with Google ADK agents"
+requires-python = ">=3.10"
+dependencies = [
+    "fastapi>=0.115.0",
+    "uvicorn[standard]>=0.32.0",
+    "python-dotenv>=1.0.0",
+    "supabase>=2.10.0",
+    "google-genai>=0.8.0",
+    "google-adk>=0.1.0",
+    "ag-ui-adk>=0.1.0",
+    "elevenlabs>=1.0.0",
+    "llmwhisperer-client>=0.15.0",
+    "pydantic>=2.0.0",
+]
+
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
